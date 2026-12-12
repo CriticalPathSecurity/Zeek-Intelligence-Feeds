@@ -18588,6 +18588,36 @@
 185.254.57.19	Intel::ADDR	Avanzato-C2	F	C2
 103.46.184.51	Intel::ADDR	Avanzato-C2	F	C2
 139.59.79.242	Intel::ADDR	Avanzato-C2	F	C2
+23.95.41.58	Intel::ADDR	Avanzato-C2	F	C2
+52.195.7.125	Intel::ADDR	Avanzato-C2	F	C2
+149.245.193.114	Intel::ADDR	Avanzato-C2	F	C2
+137.23.61.146	Intel::ADDR	Avanzato-C2	F	C2
+122.114.11.128	Intel::ADDR	Avanzato-C2	F	C2
+143.92.40.241	Intel::ADDR	Avanzato-C2	F	C2
+93.113.25.151	Intel::ADDR	Avanzato-C2	F	C2
+15.224.213.25	Intel::ADDR	Avanzato-C2	F	C2
+206.206.77.95	Intel::ADDR	Avanzato-C2	F	C2
+45.76.216.220	Intel::ADDR	Avanzato-C2	F	C2
+89.35.131.47	Intel::ADDR	Avanzato-C2	F	C2
+149.245.193.200	Intel::ADDR	Avanzato-C2	F	C2
+185.254.57.120	Intel::ADDR	Avanzato-C2	F	C2
+78.14.227.5	Intel::ADDR	Avanzato-C2	F	C2
+66.204.14.171	Intel::ADDR	Avanzato-C2	F	C2
+115.231.171.3	Intel::ADDR	Avanzato-C2	F	C2
+107.150.5.203	Intel::ADDR	Avanzato-C2	F	C2
+1.14.181.139	Intel::ADDR	Avanzato-C2	F	C2
+43.210.98.142	Intel::ADDR	Avanzato-C2	F	C2
+66.204.14.163	Intel::ADDR	Avanzato-C2	F	C2
+3.140.254.43	Intel::ADDR	Avanzato-C2	F	C2
+159.65.157.189	Intel::ADDR	Avanzato-C2	F	C2
+18.236.68.14	Intel::ADDR	Avanzato-C2	F	C2
+156.233.233.67	Intel::ADDR	Avanzato-C2	F	C2
+43.208.18.17	Intel::ADDR	Avanzato-C2	F	C2
+153.75.81.91	Intel::ADDR	Avanzato-C2	F	C2
+185.254.57.106	Intel::ADDR	Avanzato-C2	F	C2
+185.254.57.111	Intel::ADDR	Avanzato-C2	F	C2
+117.50.52.103	Intel::ADDR	Avanzato-C2	F	C2
+35.77.18.10	Intel::ADDR	Avanzato-C2	F	C2
 000055.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 002360.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 008642.xyz	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -19156,6 +19186,7 @@
 23-95-193-221-host.colocrossing.com	Intel::DOMAIN	Avanzato-C2	F	C2
 23-95-205-199-host.colocrossing.com	Intel::DOMAIN	Avanzato-C2	F	C2
 23-95-247-74-host.colocrossing.com	Intel::DOMAIN	Avanzato-C2	F	C2
+23-95-41-58-host.colocrossing.com	Intel::DOMAIN	Avanzato-C2	F	C2
 23-95-61-136-host.colocrossing.com	Intel::DOMAIN	Avanzato-C2	F	C2
 23.105.194.194.16clouds.com	Intel::DOMAIN	Avanzato-C2	F	C2
 23.106.143.84.16clouds.com	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -19245,6 +19276,7 @@
 45.62.123.77.16clouds.com	Intel::DOMAIN	Avanzato-C2	F	C2
 46-228-153.internethome.cytanet.com.cy	Intel::DOMAIN	Avanzato-C2	F	C2
 46.51.90.77.hostbrr.com	Intel::DOMAIN	Avanzato-C2	F	C2
+47.131.35.89.nl2.servers.guru	Intel::DOMAIN	Avanzato-C2	F	C2
 47572.ip-ptr.tech	Intel::DOMAIN	Avanzato-C2	F	C2
 48.26.146.216.in-addr.arpa	Intel::DOMAIN	Avanzato-C2	F	C2
 49-228-189-0.24.myaisfibre.com	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -19328,6 +19360,8 @@
 66-204-14-103.bentonvillek12.org	Intel::DOMAIN	Avanzato-C2	F	C2
 66-204-14-125.bentonvillek12.org	Intel::DOMAIN	Avanzato-C2	F	C2
 66-204-14-133.bentonvillek12.org	Intel::DOMAIN	Avanzato-C2	F	C2
+66-204-14-163.bentonvillek12.org	Intel::DOMAIN	Avanzato-C2	F	C2
+66-204-14-171.bentonvillek12.org	Intel::DOMAIN	Avanzato-C2	F	C2
 66-204-14-219.bentonvillek12.org	Intel::DOMAIN	Avanzato-C2	F	C2
 66-204-14-220.bentonvillek12.org	Intel::DOMAIN	Avanzato-C2	F	C2
 66-204-14-54.bentonvillek12.org	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -20103,7 +20137,6 @@ gmanetwork.com	Intel::DOMAIN	Avanzato-C2	F	C2
 gnrcb.com	Intel::DOMAIN	Avanzato-C2	F	C2
 go-gift.shop	Intel::DOMAIN	Avanzato-C2	F	C2
 goaccess.floorfighters.de	Intel::DOMAIN	Avanzato-C2	F	C2
-gogpu.net	Intel::DOMAIN	Avanzato-C2	F	C2
 gohipidog.com	Intel::DOMAIN	Avanzato-C2	F	C2
 gongshi8.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 goo.gl	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -20932,7 +20965,8 @@ ok4488.com	Intel::DOMAIN	Avanzato-C2	F	C2
 olimpltd.fvds.ru	Intel::DOMAIN	Avanzato-C2	F	C2
 omitac.com	Intel::DOMAIN	Avanzato-C2	F	C2
 onboardingcenter.it.com	Intel::DOMAIN	Avanzato-C2	F	C2
-online-uat-ke.icealion.com	Intel::DOMAIN	Avanzato-C2	F	C2
+online-uat-ug.icealion.com	Intel::DOMAIN	Avanzato-C2	F	C2
+onlypoint.com	Intel::DOMAIN	Avanzato-C2	F	C2
 onqbcavf.idfnv.net	Intel::DOMAIN	Avanzato-C2	F	C2
 oo-main-db-c33d6634.mongo.ondigitalocean.com	Intel::DOMAIN	Avanzato-C2	F	C2
 openapi-qa.cemexgo.com	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -20988,6 +21022,7 @@ panda-buy.ru	Intel::DOMAIN	Avanzato-C2	F	C2
 panda.org.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 panda1818.com	Intel::DOMAIN	Avanzato-C2	F	C2
 panda3dp.com	Intel::DOMAIN	Avanzato-C2	F	C2
+pandabubu.com	Intel::DOMAIN	Avanzato-C2	F	C2
 pandacoltd.com	Intel::DOMAIN	Avanzato-C2	F	C2
 pandatools.cc	Intel::DOMAIN	Avanzato-C2	F	C2
 pandatrain.cn	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -21856,6 +21891,7 @@ vhost-216-118-101-98.acceleratedweb.net	Intel::DOMAIN	Avanzato-C2	F	C2
 vhost-216-118-101-99.acceleratedweb.net	Intel::DOMAIN	Avanzato-C2	F	C2
 vi.ugamezone.com	Intel::DOMAIN	Avanzato-C2	F	C2
 via-secure.org	Intel::DOMAIN	Avanzato-C2	F	C2
+viajes.com.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 video-chat.prox-ima.it	Intel::DOMAIN	Avanzato-C2	F	C2
 villatrelaghi.prox-ima.it	Intel::DOMAIN	Avanzato-C2	F	C2
 vinecapitalinc.com	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -22336,6 +22372,7 @@ www.omitac.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.ottobsyqz.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.ottosbyz.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.panda3dp.com	Intel::DOMAIN	Avanzato-C2	F	C2
+www.pandabubu.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.pandacoltd.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.pandadirect.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 www.pandatools.cc	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -22390,6 +22427,7 @@ www.uott.com.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 www.vacationrental-directory.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.vddns.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 www.vdinhtung.top	Intel::DOMAIN	Avanzato-C2	F	C2
+www.viajes.com.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 www.voguesvp.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.wandriftchina.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.wangye1.com	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -22434,6 +22472,7 @@ www.zj68.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 www.zjaifu.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.zjhcmotor.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.zos.kw.zain.com	Intel::DOMAIN	Avanzato-C2	F	C2
+www.zygardentools.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www.zzhfcu.com	Intel::DOMAIN	Avanzato-C2	F	C2
 www2.asf.com.pt	Intel::DOMAIN	Avanzato-C2	F	C2
 wwwhotring53.fvds.ru	Intel::DOMAIN	Avanzato-C2	F	C2
@@ -22513,5 +22552,6 @@ zk.scu.edu.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 zl.xovc.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 zou3.nc6jan20pol.co	Intel::DOMAIN	Avanzato-C2	F	C2
 zxcf.lylkjgs.cn	Intel::DOMAIN	Avanzato-C2	F	C2
+zygardentools.com	Intel::DOMAIN	Avanzato-C2	F	C2
 zzbkhcp.scu.edu.cn	Intel::DOMAIN	Avanzato-C2	F	C2
 zzhfcu.com	Intel::DOMAIN	Avanzato-C2	F	C2
