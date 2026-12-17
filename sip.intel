@@ -1,14 +1,4 @@
 #fields	indicator	indicator_type	meta.source	meta.do_notice	meta.desc
-47.251.249.238	Intel::ADDR	SIP	F	Malicious-SIP
-151.243.11.196	Intel::ADDR	SIP	F	Malicious-SIP
-45.133.173.25	Intel::ADDR	SIP	F	Malicious-SIP
-195.206.182.219	Intel::ADDR	SIP	F	Malicious-SIP
-2.57.17.147	Intel::ADDR	SIP	F	Malicious-SIP
-185.247.137.82	Intel::ADDR	SIP	F	Malicious-SIP
-152.32.176.68	Intel::ADDR	SIP	F	Malicious-SIP
-182.119.229.217	Intel::ADDR	SIP	F	Malicious-SIP
-198.98.57.120	Intel::ADDR	SIP	F	Malicious-SIP
-89.21.67.171	Intel::ADDR	SIP	F	Malicious-SIP
 2.57.17.203	Intel::ADDR	SIP	F	Malicious-SIP
 89.21.67.177	Intel::ADDR	SIP	F	Malicious-SIP
 66.132.224.228	Intel::ADDR	SIP	F	Malicious-SIP
@@ -2690,3 +2680,10 @@
 35.206.153.174	Intel::ADDR	SIP	F	Malicious-SIP
 85.217.149.54	Intel::ADDR	SIP	F	Malicious-SIP
 64.205.72.215	Intel::ADDR	SIP	F	Malicious-SIP
+185.247.137.179	Intel::ADDR	SIP	F	Malicious-SIP
+103.148.131.17	Intel::ADDR	SIP	F	Malicious-SIP
+152.32.187.232	Intel::ADDR	SIP	F	Malicious-SIP
+66.132.186.166	Intel::ADDR	SIP	F	Malicious-SIP
+111.113.88.235	Intel::ADDR	SIP	F	Malicious-SIP
+8.216.5.111	Intel::ADDR	SIP	F	Malicious-SIP
+66.132.186.210	Intel::ADDR	SIP	F	Malicious-SIP
