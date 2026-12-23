@@ -5,6 +5,7 @@
 101.32.241.122	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 101.33.81.242	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 101.35.218.172	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+101.36.116.204	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 101.36.118.49	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 101.36.119.203	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 101.36.127.11	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -16,7 +17,6 @@
 101.53.149.146	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 101.53.149.165	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 101.91.126.150	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
-101.96.193.145	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 101.96.193.183	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 102.140.97.134	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 102.210.148.92	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -110,6 +110,7 @@
 103.252.123.105	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.25.47.94	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.255.109.151	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+103.26.136.3	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.28.112.1	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.28.38.166	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.42.115.3	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -131,6 +132,7 @@
 103.77.126.52	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.77.210.65	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.77.210.83	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+103.77.210.85	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.77.210.87	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.77.240.239	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 103.81.87.164	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -151,6 +153,7 @@
 104.199.176.250	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 104.207.64.134	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 104.208.108.166	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+104.233.0.38	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 104.244.74.84	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 104.248.160.169	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 104.248.201.187	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -185,7 +188,6 @@
 108.174.146.228	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 108.174.147.36	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 108.174.156.122	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
-108.50.136.33	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 109.194.108.203	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 109.205.211.34	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 110.166.64.59	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -194,10 +196,13 @@
 111.230.133.173	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 111.230.137.115	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 111.238.174.6	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+111.26.181.186	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 111.68.107.91	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 112.104.246.63	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 112.151.168.124	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 112.161.75.207	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+112.172.218.72	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+112.199.113.210	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 112.217.188.122	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 112.219.151.50	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 112.220.250.20	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -216,6 +221,7 @@
 114.34.106.146	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 114.34.130.221	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 114.35.59.237	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+114.80.110.123	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 115.132.203.61	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 115.160.97.208	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 115.178.75.242	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -267,10 +273,12 @@
 117.62.22.127	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 117.6.44.221	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 117.72.34.79	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+117.72.35.56	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 118.105.243.120	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 118.107.139.224	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 118.139.164.171	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 118.179.102.248	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+118.179.212.92	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 118.187.8.10	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 118.193.36.229	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 118.193.39.103	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -298,6 +306,7 @@
 120.48.176.103	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 120.48.38.253	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 120.48.41.163	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+120.71.11.120	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 120.71.5.15	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 121.125.67.137	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 121.147.201.82	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -316,6 +325,7 @@
 122.152.224.221	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 122.155.184.186	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 122.160.221.219	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+122.166.154.21	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 122.166.49.42	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 122.168.123.73	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 122.168.197.138	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -397,6 +407,7 @@
 129.121.146.202	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 129.121.147.118	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 129.121.147.193	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+129.121.147.58	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 129.121.151.7	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 129.121.74.52	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 129.121.75.215	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -418,6 +429,7 @@
 13.140.174.64	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 13.140.75.90	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 132.145.112.250	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+132.145.122.251	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 132.226.92.209	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 132.243.222.137	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 133.88.104.87	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -444,6 +456,7 @@
 138.68.7.3	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 138.84.42.152	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 13.90.206.6	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+139.185.55.154	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 139.198.113.29	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 139.199.71.37	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 139.255.254.163	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -465,6 +478,7 @@
 14.224.227.189	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 14.225.174.232	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 14.231.209.207	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+142.86.118.77	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 143.110.145.158	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 143.20.154.71	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 14.34.249.175	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -495,6 +509,7 @@
 148.3.204.56	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 150.109.238.33	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 150.109.255.82	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+150.109.82.243	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 150.136.104.48	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 150.136.214.177	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 150.136.227.229	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -593,6 +608,7 @@
 161.132.4.157	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 161.248.189.72	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 161.35.105.249	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+162.19.252.77	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 163.44.193.162	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 163.7.11.126	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 163.7.11.155	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -631,6 +647,7 @@
 165.22.11.156	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 165.227.160.189	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 165.227.204.92	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+165.245.187.166	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 166.1.1.157	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 166.1.237.230	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 166.148.146.247	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -671,6 +688,7 @@
 171.231.187.139	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 171.231.191.164	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 171.231.194.18	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+171.231.194.84	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 171.231.195.211	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 171.231.195.34	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 171.231.198.186	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -691,6 +709,7 @@
 175.198.62.180	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 175.200.68.27	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 175.203.57.19	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+175.212.245.22	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 175.214.123.79	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 175.225.155.127	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 175.27.155.154	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -767,6 +786,7 @@
 185.158.22.150	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 185.193.240.246	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 185.194.205.32	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+185.196.21.233	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 185.206.32.100	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 185.207.67.213	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 185.223.93.198	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -783,6 +803,7 @@
 185.9.193.111	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 186.10.86.130	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 186.109.203.150	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+186.121.202.52	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 186.121.233.8	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 186.122.177.140	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 186.158.183.66	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -879,9 +900,11 @@
 193.47.62.69	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 193.70.91.42	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 193.95.2.104	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+193.95.2.203	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 193.95.2.209	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 194.145.209.50	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 194.163.171.68	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+194.186.213.202	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 194.228.130.179	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 194.5.176.212	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 195.122.253.45	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1006,6 +1029,8 @@
 203.170.192.251	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 203.190.153.90	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 203.192.232.180	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+203.205.37.233	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+203.96.189.219	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 204.148.30.38	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 205.185.126.219	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 20.55.45.217	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1029,18 +1054,19 @@
 210.172.166.41	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 210.172.166.75	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 2.102.255.5	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+210.5.77.37	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 210.61.148.26	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 210.6.41.224	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 210.90.155.178	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.106.133.202	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.139.254.83	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.155.100.9	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+211.170.81.137	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.178.247.182	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.201.170.210	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.20.70.103	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.223.96.54	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.226.70.9	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
-211.230.3.71	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.240.117.200	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.251.245.88	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 211.253.37.225	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1068,6 +1094,8 @@
 217.70.3.26	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 2.180.32.104	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 218.150.184.241	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+218.201.12.226	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+218.201.250.120	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 218.51.148.194	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 218.78.28.1	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 219.150.93.157	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1120,16 +1148,15 @@
 27.78.126.9	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.78.74.10	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.0.18	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
-27.79.0.195	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.1.145	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.2.218	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.2.234	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
-27.79.3.3	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.40.217	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.41.224	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.43.22	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.44.162	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.44.255	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+27.79.46.126	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.46.66	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.46.67	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.47.163	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1137,11 +1164,12 @@
 27.79.5.175	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.5.67	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 27.79.6.185	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
-27.79.7.241	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 31.131.30.2	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 31.179.197.26	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 31.59.155.16	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+31.59.160.23	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 31.6.1.249	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+31.76.240.150	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 31.76.57.198	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 31.76.97.108	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 31.77.204.25	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1157,6 +1185,7 @@
 35.206.129.160	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.132.190	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.133.147	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+35.206.134.210	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.139.131	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.140.186	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.141.5	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1169,6 +1198,7 @@
 35.206.163.251	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.164.189	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.167.114	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+35.206.171.144	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.176.1	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.177.22	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.206.182.187	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1182,7 +1212,6 @@
 35.210.122.62	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.123.201	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.123.92	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
-35.210.125.227	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.125.55	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.13.235	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.135.215	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1264,6 +1293,7 @@
 35.210.45.240	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.47.104	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.48.37	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+35.210.48.46	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.49.82	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.57.153	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 35.210.61.208	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1374,6 +1404,7 @@
 43.128.92.189	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.129.33.232	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.129.44.66	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+43.129.53.159	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.129.56.70	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.130.230.20	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.130.234.201	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1384,6 +1415,7 @@
 43.131.232.98	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.132.147.253	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.133.219.90	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+43.133.235.179	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.133.238.188	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.133.246.60	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.133.255.96	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1414,7 +1446,6 @@
 43.153.101.191	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.153.104.114	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.153.113.111	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
-43.153.114.203	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.153.121.250	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.153.172.242	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.153.185.56	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1427,6 +1458,7 @@
 43.155.152.81	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.155.248.142	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.156.115.178	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+43.156.121.212	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.156.12.237	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.156.136.47	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 43.156.145.16	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1502,6 +1534,7 @@
 45.187.121.38	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 45.191.132.3	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 45.191.204.140	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+45.191.4.252	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 45.194.92.46	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 45.195.221.26	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 45.198.224.92	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1536,6 +1569,7 @@
 49.207.40.162	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 49.231.192.36	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 49.248.223.6	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+49.249.63.195	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 49.37.227.131	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 49.51.201.22	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 49.51.231.138	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1718,6 +1752,7 @@
 69.5.21.194	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 69.5.21.196	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 69.6.207.8	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+69.6.221.18	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 69.6.234.27	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 69.76.240.64	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 70.120.203.193	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1755,6 +1790,7 @@
 79.189.20.57	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 79.34.224.119	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 80.94.92.142	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+80.94.92.69	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 81.169.193.198	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 81.169.205.153	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 81.172.150.13	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1784,6 +1820,7 @@
 85.198.19.217	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 85.198.19.239	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 85.198.19.241	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+85.198.19.242	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 85.198.19.251	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 85.206.68.80	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 85.214.54.31	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1810,6 +1847,7 @@
 91.134.133.184	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 91.208.194.40	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 91.231.218.149	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+91.236.116.50	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 91.80.152.131	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 91.80.177.25	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 91.90.81.133	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
@@ -1824,6 +1862,7 @@
 93.123.109.181	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 93.123.109.183	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 93.88.204.39	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
+94.125.103.130	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 94.182.168.149	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 94.20.62.126	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
 94.20.62.78	Intel::ADDR	Emerging-Threats	F	Compromised-IPs
